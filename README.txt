@@ -19,7 +19,7 @@ For Q5: CALL PrintAllWatchHistories();
 
 
 
-Git repository link: https://github.com/yourusername/cs6302-lab2 (make public after deadline).
+Git repository link: https://github.com/dharmask/Lab2-MySQL-Activity
 Assumptions and Interpretations:
 
 Altered Subscribers table to use AUTO_INCREMENT for SubscriberID to simplify ID generation in Q3; required dropping/re-adding FK in WatchHistory to avoid errors.
